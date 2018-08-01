@@ -14,6 +14,33 @@
     * 支持搜索相关关键字
     * 支持查看作者相关信息
 
+## Thanks
+
+[AndResGuard](https://github.com/shwenzhang/AndResGuard)
+
+[Android support libraries](https://developer.android.com/topic/libraries/support-library)
+
+[ButterKnife](http://jakewharton.github.io/butterknife/)
+
+[Glide](https://github.com/bumptech/glide)
+
+[gradle-retrolambda](https://github.com/evant/gradle-retrolambda)
+
+[JSoup](https://github.com/jhy/jsoup/)
+
+[leakcanary](https://github.com/square/leakcanary)
+
+[MaterialSearchView](http://miguelcatalan.info/2015/09/23/MaterialSearchView/)
+
+[OkHttp](http://square.github.io/okhttp/)
+
+[PowerRecyclerView](https://github.com/lovejjfg/PowerRecyclerView)
+
+[Retrofit](http://square.github.io/retrofit/)
+
+[RxAndroid](https://github.com/ReactiveX/RxAndroid)
+
+[RxJava](https://github.com/ReactiveX/RxJava)
 
 
 
